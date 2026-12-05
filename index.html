@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kubernetes Cluster Management Platform</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#0b1220;color:#e5e7eb}
+header{padding:65px 10%;background:linear-gradient(120deg,#102b50,#075985)}
+h1{font-size:38px;margin-bottom:12px}
+header p{color:#dbeafe;font-size:17px;line-height:1.6}
+main{max-width:1100px;margin:35px auto;padding:20px}
+h2{color:#38bdf8;margin-top:35px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:#172338;padding:22px;border:1px solid #334155;border-radius:12px}
+.card h3{color:#7dd3fc}
+.card p{color:#cbd5e1;line-height:1.6}
+.badge{display:inline-block;background:#164e63;color:#a5f3fc;padding:7px 12px;border-radius:20px;margin:5px}
+footer{text-align:center;padding:30px;color:#94a3b8}
+a{color:#7dd3fc}
+</style>
+</head>
+<body>
+<header>
+<h1>Kubernetes Cluster Management Platform</h1>
+<p>A hands-on Cloud & Platform Engineering project demonstrating Kubernetes workload management, application deployment, configuration, storage, scaling and monitoring.</p>
+<span class="badge">Kubernetes</span>
+<span class="badge">Docker</span>
+<span class="badge">YAML</span>
+<span class="badge">Metrics Server</span>
+</header>
+<main>
+<h2>Project Overview</h2>
+<p>This project uses a local Docker Desktop Kubernetes cluster to deploy and manage a production-style application environment.</p>
+
+<h2>Architecture & Components</h2>
+<div class="grid">
+<div class="card"><h3>Deployments</h3><p>Platform web application deployed with three replicas for workload availability.</p></div>
+<div class="card"><h3>Services</h3><p>Kubernetes Service and NodePort networking for application access.</p></div>
+<div class="card"><h3>Configuration</h3><p>ConfigMaps and Secrets for separating configuration from application workloads.</p></div>
+<div class="card"><h3>Persistent Storage</h3><p>PersistentVolumeClaim configured and bound for persistent application data.</p></div>
+<div class="card"><h3>Autoscaling</h3><p>Horizontal Pod Autoscaler configured with a CPU utilization target.</p></div>
+<div class="card"><h3>Monitoring</h3><p>Metrics Server installed to retrieve node and pod resource metrics.</p></div>
+</div>
+
+<h2>Technology Stack</h2>
+<div>
+<span class="badge">Kubernetes</span><span class="badge">Docker Desktop</span>
+<span class="badge">kubectl</span><span class="badge">Linux</span>
+<span class="badge">YAML</span><span class="badge">Metrics Server</span>
+<span class="badge">Git</span><span class="badge">GitHub</span>
+</div>
+
+<h2>Project Validation</h2>
+<div class="card">
+<p>✓ Kubernetes node Ready</p>
+<p>✓ Platform deployment: 3 replicas</p>
+<p>✓ Service configured on NodePort 31080</p>
+<p>✓ ConfigMap and Secret created</p>
+<p>✓ PersistentVolumeClaim Bound</p>
+<p>✓ Horizontal Pod Autoscaler configured</p>
+<p>✓ Node metrics available</p>
+</div>
+
+<h2>Project Repository</h2>
+<p><a href="https://github.com/swathi203dev/kubernetes-cluster-management">View source code on GitHub</a></p>
+<p><strong>Note:</strong> This website documents the project. The Kubernetes workloads run on a local Docker Desktop cluster; they are not hosted publicly by GitHub Pages.</p>
+</main>
+<footer>Cloud & Platform Engineering Portfolio | Kubernetes Project</footer>
+</body>
+</html>
